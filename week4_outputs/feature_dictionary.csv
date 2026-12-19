@@ -1,0 +1,9 @@
+feature,definition,level,purpose
+price_log,log1p(price_usd),Product,Reduces price skew
+price_band,Tertile bands of price_usd,Product,Budget/mid/premium segmentation
+popularity_log,log1p(loves_count),Product,Popularity with reduced skew
+ingredient_count,Count of comma/semicolon-separated tokens,Product,Basic ingredient-list size proxy
+mentions_irritation,Keyword match in review_text,Review,Exploratory aspect flag; requires validation
+review_word_count,Word count of review_text,Review,Review length/completeness
+review_recency_days,Latest review date minus submission_time,Review,Temporal weighting
+positive_feedback_ratio,Positive feedback / total feedback,Review,Relative helpful feedback signal
