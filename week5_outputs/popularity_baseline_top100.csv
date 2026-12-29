@@ -1,0 +1,101 @@
+product_id,product_name,brand_name,primary_category,rating,reviews,loves_count,price_usd,popularity_score
+P173726,Facial Cotton,Shiseido,Skincare,4.8284,2827.0,133163,13.0,0.9249713766612843
+P443352,Mini Daily Microfoliant Exfoliator,Dermalogica,Skincare,4.696,4598.0,110141,18.0,0.9151080512382379
+P423688,Daily Microfoliant Exfoliator,Dermalogica,Skincare,4.696,4598.0,95311,65.0,0.9140671850033713
+P269122,Alpha Beta Extra Strength Daily Peel Pads,Dr. Dennis Gross Skincare,Skincare,4.5455,7412.0,234295,92.0,0.9093265060425815
+P420652,Lip Sleeping Mask Intense Hydration with Vitamin C,LANEIGE,Skincare,4.3508,16118.0,1081315,24.0,0.9091119999999998
+P12573,Intense Therapy Lip Balm SPF 25,Jack Black,Skincare,4.6818,3595.0,123439,10.0,0.9088615352080629
+P42204,Rosebud Salve,Rosebud Perfume Co.,Skincare,4.6463,5199.0,81724,7.0,0.9085378048765302
+P248407,Ultra Repair Cream Intense Hydration,First Aid Beauty,Skincare,4.52,7539.0,300432,38.0,0.9078967813227655
+P417238,Green Clean Makeup Removing Cleansing Balm,Farmacy,Skincare,4.4958,6158.0,403801,36.0,0.9024605181839496
+P442563,AHA 30% + BHA 2% Exfoliating Peeling Solution,The Ordinary,Skincare,4.5734,3242.0,533877,9.5,0.9020925895331754
+P394639,The True Cream Aqua Bomb,belif,Skincare,4.4841,7292.0,265050,38.0,0.901281300540514
+P218700,100 percent Pure Argan Oil,Josie Maran,Skincare,4.4998,7763.0,134089,49.0,0.8998668318554575
+P270594,Vitamin Enriched Face Base Priming Moisturizer,Bobbi Brown,Skincare,4.6058,3440.0,171118,66.0,0.8996626698551567
+P394624,The True Cream Moisturizing Bomb,belif,Skincare,4.5631,4523.0,151868,38.0,0.8984747910304002
+P500633,Tea Elixir Niacinamide & Hyaluronic Acid Anti-Aging Serum,fresh,Skincare,4.7724,1872.0,21533,80.0,0.8955117126729805
+P126301,Take The Day Off Cleansing Balm Makeup Remover,CLINIQUE,Skincare,4.5294,4375.0,185324,38.0,0.8945030925374846
+P479841,Floral Recovery Overnight Mask with Squalane,fresh,Skincare,4.797,1128.0,30022,69.0,0.8908971714530919
+P503936,Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix,fresh,Skincare,4.8434,1386.0,6292,95.0,0.8903957593747845
+P7880,Soy Hydrating Gentle Face Cleanser,fresh,Skincare,4.3628,8733.0,282865,39.0,0.8884899059825375
+P411403,Confidence in a Cream Anti-Aging Hydrating Moisturizer,IT Cosmetics,Skincare,4.62,2484.0,62988,20.0,0.8877378760792246
+P456412,Greek Yoghurt Foaming Cream Cleanser,KORRES,Skincare,4.5667,4186.0,38097,28.0,0.8874275214400158
+P397890,Original Skin Retexturizing Mask with Rose Clay,Origins,Skincare,4.6207,1769.0,103131,32.0,0.8843800293270873
+P429242,Clear Sunscreen Stick SPF 50+,Shiseido,Skincare,4.6566,1529.0,74272,30.0,0.8840351929359468
+P453816,Mini Take The Day Off Cleansing Balm Makeup Remover,CLINIQUE,Skincare,4.5294,4375.0,37388,14.0,0.8829817863262244
+P466155,The Dewy Serum Resurfacing and Plumping Treatment,Tatcha,Skincare,4.6355,1391.0,77027,89.0,0.8793918801798808
+P476414,5 Stars Retinol + Niacinamide Eye Serum,Sunday Riley,Skincare,4.6414,1718.0,35885,65.0,0.8790763026561411
+P461537,The Rice Wash Skin-Softening Cleanser,Tatcha,Skincare,4.5018,2449.0,190401,40.0,0.8788587659610207
+P483679,Truth Barrier Booster Orange Ferment Vitamin C Essence,OLEHENRIKSEN,Skincare,4.814,602.0,24293,48.0,0.8788055169401464
+P443563,Lip Glowy Balm,LANEIGE,Skincare,4.3923,3722.0,471406,18.0,0.8786924883353818
+P42205,Strawberry Lip Balm,Rosebud Perfume Co.,Skincare,4.559,2440.0,55765,8.0,0.8779524363054609
+P468658,Volcanic AHA Pore Clearing Clay Mask,innisfree,Skincare,4.6149,1197.0,104838,16.0,0.8756280516127721
+P471237,Rose & Hyaluronic Acid Deep Hydration Moisturizer,fresh,Skincare,4.5877,1807.0,52868,46.0,0.8753892322705698
+P122900,Dramatically Different Moisturizing Gel,CLINIQUE,Skincare,4.4383,3977.0,95864,32.5,0.875036121715556
+P309308,Good Genes All-In-One AHA Lactic Acid Treatment,Sunday Riley,Skincare,4.3375,5393.0,262434,122.0,0.8744589191686247
+P479318,10% Niacinamide Night Mask,Farmacy,Skincare,4.6759,901.0,56372,44.0,0.873843634696787
+P503668,Barrier+ Triple Lipid + Collagen + Niacinamide Activating Serum,Skinfix,Skincare,4.8242,455.0,20730,69.0,0.8733233866435557
+P422905,Moisturizing Eye Bomb with Squalane,belif,Skincare,4.4641,2965.0,101158,48.0,0.8729744700268554
+P248404,Pure Skin Face Cleanser,First Aid Beauty,Skincare,4.3738,4727.0,146805,24.0,0.872639295746003
+P454313,Cica Sleeping Mask,LANEIGE,Skincare,4.6375,971.0,80111,34.0,0.8725401002576033
+P421996,Ultra Facial Moisturizing Cream with Squalane,Kiehl's Since 1851,Skincare,4.4469,2515.0,201776,78.0,0.8721391869934834
+P456392,Daily UV Defense Invisible Broad Spectrum SPF 36 Sunscreen,innisfree,Skincare,4.5393,1452.0,145749,16.0,0.8713993287530344
+P427417,Niacinamide 10% + Zinc 1% Oil Control Serum,The Ordinary,Skincare,4.2439,5778.0,763168,6.0,0.8704614022594934
+P433444,Clear Improvement Charcoal Honey Mask to Purify and Nourish,Origins,Skincare,4.6453,1074.0,34965,37.0,0.8697443352725747
+P456398,Ultimate Sun Protector Lotion SPF 50+ Sunscreen,Shiseido,Skincare,4.4864,2936.0,42257,50.0,0.8696109170172726
+P432668,D-Bronzi Anti-Pollution Bronzing Drops with Peptides,Drunk Elephant,Skincare,4.433,2037.0,328059,38.0,0.8693415678699679
+P431848,Cold Plunge Pore Mask,OLEHENRIKSEN,Skincare,4.5335,1522.0,102859,41.0,0.8690501873379916
+P458219,Watermelon Glow PHA + BHA Pore-Tight Toner,Glow Recipe,Skincare,4.3728,3305.0,252846,34.0,0.8690264987915919
+P427413,Lactic Acid 10% + HA 2% Exfoliating Serum,The Ordinary,Skincare,4.5035,1289.0,295071,8.9,0.8690074599195338
+P54509,Tonique Confort Re-Hydrating Comforting Toner with Acacia Honey,Lancôme,Skincare,4.5585,1581.0,55339,39.0,0.8688733012638841
+P501254,Watermelon Glow AHA Night Treatment,Glow Recipe,Skincare,4.6795,730.0,46292,40.0,0.8685902069289566
+P122718,Exfoliating Face Scrub,CLINIQUE,Skincare,4.6122,1194.0,40899,26.0,0.8684233011403445
+P433520,Magic Cream Moisturizer with Hyaluronic Acid,Charlotte Tilbury,Skincare,4.4045,3434.0,111513,100.0,0.8683626007448992
+P392235,The Camellia Oil 2-in-1 Makeup Remover & Cleanser,Tatcha,Skincare,4.4815,1836.0,142010,50.0,0.867961511641669
+P427406,Glycolic Acid 7% Exfoliating Toning Solution,The Ordinary,Skincare,4.3456,2891.0,542743,13.0,0.8679542834547924
+P500240,Daily Milkfoliant Exfoliator,Dermalogica,Skincare,4.7943,559.0,9681,65.0,0.8678987894350579
+P409800,Cleansing & Exfoliating Wipes,SEPHORA COLLECTION,Skincare,4.3383,3837.0,266116,3.0,0.8676450956007258
+P377561,FIRMx Exfoliating Peel Gel,Peter Thomas Roth,Skincare,4.5391,1686.0,56547,49.0,0.8676393865565505
+P297524,Clear Improvement Active Charcoal Mask to Clear Pores,Origins,Skincare,4.3292,4526.0,194892,17.0,0.8675377692002068
+P392246,T.L.C. Framboos Glycolic Resurfacing Night Serum,Drunk Elephant,Skincare,4.3492,3439.0,290028,90.0,0.8675302330320491
+P415771,The Essence Skincare Boosting Treatment,Tatcha,Skincare,4.4442,2483.0,113656,110.0,0.8673657186406581
+P232915,ExfoliKate Intensive Pore Exfoliating Treatment,Kate Somerville,Skincare,4.4375,2990.0,75332,98.0,0.8673021028987427
+P482074,Dream Oasis Deep Hydration Serum,Summer Fridays,Skincare,4.7361,485.0,41405,44.0,0.8672839829936199
+P387261,Pumpkin Enzyme Mask Enzymatic Dermal Resurfacer,Peter Thomas Roth,Skincare,4.6611,720.0,55129,60.0,0.8669872702138383
+P466123,Watermelon Glow Niacinamide Dew Drops,Glow Recipe,Skincare,4.3975,2136.0,389213,35.0,0.8665811165803377
+P500288,1% Vitamin A Retinol Serum,Farmacy,Skincare,4.766,453.0,24674,60.0,0.8663381626832892
+P472468,Watermelon Glow Hyaluronic Clay Pore-Tight Facial Mask,Glow Recipe,Skincare,4.5912,981.0,76226,40.0,0.8659116205508611
+P466142,Lemonade Smoothing Scrub,OLEHENRIKSEN,Skincare,4.5795,1277.0,42708,35.0,0.8655430964068062
+P473322,Dewtopia 20% Acid Night Treatment,OLEHENRIKSEN,Skincare,4.5614,1466.0,39989,60.0,0.8653830131505302
+P164932,Minted Rose Lip Balm,Rosebud Perfume Co.,Skincare,4.5225,1981.0,34913,8.0,0.8651717083209824
+P455236,Glow Lip Pop Lip Balm,Glow Recipe,Skincare,4.5778,1047.0,73756,22.0,0.8651414178474321
+P481831,Tan Tonic Glow Drops,St. Tropez,Skincare,4.6686,1053.0,11386,42.0,0.8645241374069992
+P503879,Wake Up Honey Eye Cream with Brightening Vitamin C,Farmacy,Skincare,4.7118,569.0,28506,45.0,0.8644866485386034
+P474377,Indigo Overnight Repair Serum in Cream Treatment,Tatcha,Skincare,4.5474,1098.0,104455,92.0,0.8643710525809138
+P440312,Lotus Anti-Aging Night Moisturizer,fresh,Skincare,4.4843,1687.0,103629,56.0,0.8643394201091716
+P378852,GinZing Ultra-Hydrating Energy-Boosting Cream,Origins,Skincare,4.401,3135.0,87846,36.0,0.8642755278986192
+P230538,Brumisateur Natural Mineral Water Facial Spray Travel Duo,Evian,Skincare,4.5632,1550.0,27905,17.0,0.8641949371275415
+P446930,Cream Skin Toner & Moisturizer,LANEIGE,Skincare,4.4481,1859.0,143173,33.0,0.8636010900949792
+P503651,Dewtopia 5% AHA Firming Night Crème,OLEHENRIKSEN,Skincare,4.8319,339.0,10448,60.0,0.8634100288241574
+P482535,Strawberry Smooth BHA + AHA Salicylic Acid Serum,Glow Recipe,Skincare,4.5439,1024.0,118258,42.0,0.8633352480276526
+P467762,Mini Watermelon Glow PHA + BHA Pore-Tight Toner,Glow Recipe,Skincare,4.3728,3305.0,111141,15.0,0.8631103171535264
+P457005,Rose & Squalane Deep Hydration Oil-Infused Serum,fresh,Skincare,4.5838,978.0,55320,60.0,0.8625051977204239
+P442836,Barrier+ Foaming Oil Hydrating Cleanser,Skinfix,Skincare,4.5791,993.0,56605,30.0,0.8623263829948602
+P377533,Alpha Beta Universal Daily Peel Pads,Dr. Dennis Gross Skincare,Skincare,4.4899,1382.0,121149,92.0,0.8621334373518011
+P462699,Plum Plump Hyaluronic Acid Serum,Glow Recipe,Skincare,4.4249,1918.0,159339,45.0,0.8617677617598765
+P475630,Mini Mandelic Acid + Superfood Unity Exfoliant,Youth To The People,Skincare,4.6747,584.0,36699,16.0,0.8616471891264667
+P474822,Daily Glycolic Cleanser,Dermalogica,Skincare,4.7843,357.0,17736,37.0,0.8616195694142332
+P411387,Superfood Antioxidant Cleanser,Youth To The People,Skincare,4.2112,5851.0,404142,39.0,0.8615670148237118
+P411365,Retinol Youth Renewal Serum,Murad,Skincare,4.5878,1031.0,38145,92.0,0.8614780863075863
+P474832,Sugar Recovery Lip Mask Advanced Therapy,fresh,Skincare,4.6973,598.0,21441,28.0,0.8614313052016065
+P426340,The Rice Polish Foaming Enzyme Powder,Tatcha,Skincare,4.4278,1725.0,184011,68.0,0.8610216399065544
+P473725,Resurfacing Peel Mask,SEPHORA COLLECTION,Skincare,4.8299,241.0,20307,18.0,0.8608935040287773
+P423148,Precleanse Cleansing Oil,Dermalogica,Skincare,4.5435,1229.0,49959,49.0,0.8608414388084917
+P503726,B3 Nice 10% Niacinamide Serum,Sunday Riley,Skincare,4.726,624.0,9940,65.0,0.8607938836652241
+P395615,Pore Minimizing Instant Detox Mask,Caudalie,Skincare,4.5015,1029.0,185939,42.0,0.8607569205850648
+P12045,Grape Water Moisturizing Face Mist,Caudalie,Skincare,4.4431,1686.0,140024,12.0,0.8607255951003274
+P503197,Juneberry & Collagen Hydrating Cold Cream Cleanser,alpyn beauty,Skincare,4.895,238.0,5754,39.0,0.860674306157031
+P479327,Plum Plump Hyaluronic Acid Moisturizer,Glow Recipe,Skincare,4.4624,1449.0,146036,39.0,0.8606048187382666
+P504125,Strawberry BHA Pore-Smooth Blur Drops,Glow Recipe,Skincare,4.686,535.0,31946,32.0,0.8604249615525597
+P482264,Cookies N Clean Whipped Clay Pore Detox Face Mask with Salicylic Acid + Charcoal,Fenty Skin,Skincare,4.6897,390.0,73465,35.0,0.8604247875201573
+P443845,Hyaluronic Acid Hydrating Serum,The INKEY List,Skincare,4.4073,1964.0,169217,9.99,0.8602257047657669

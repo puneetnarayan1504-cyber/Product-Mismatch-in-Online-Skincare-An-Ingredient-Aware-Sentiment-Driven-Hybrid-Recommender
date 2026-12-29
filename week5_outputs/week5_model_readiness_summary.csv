@@ -1,0 +1,8 @@
+item,value
+unique_products_used,2420
+tfidf_features,49444
+content_model,TF-IDF + cosine similarity
+baseline,rating + review volume + loves count
+sentiment_model_trained,No - review text labels/model not supplied
+collaborative_filtering_evaluated,No - requires user_id/product_id interactions
+offline_precision_recall_evaluated,No - requires held-out user-item interactions
