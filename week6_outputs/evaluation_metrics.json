@@ -1,0 +1,423 @@
+{
+  "data_inventory": {
+    "total_catalog_products": 8494,
+    "skincare_products": 2420,
+    "review_files_loaded_in_week6": {
+      "reviews_1250-end.csv": 49977,
+      "reviews_250-500.csv": 206725,
+      "reviews_500-750.csv": 116262,
+      "reviews_750-1250.csv": 119317
+    },
+    "total_reviews_loaded_in_week6": 492281,
+    "week4_full_dataset_reviews": 1094411,
+    "week4_full_dataset_files": 5,
+    "note": "reviews_0-250.csv was included in Week 4 aggregates (1,094,411 reviews) but is not present in data/ currently; Week 6 live modeling uses the 4 available review CSVs."
+  },
+  "classification_meta": {
+    "sample_total": 80000,
+    "train_rows": 64000,
+    "test_rows": 16000,
+    "overall_mismatch_rate": 0.1892,
+    "merged_skincare_reviews_available": 492281
+  },
+  "classification_results": {
+    "Pre-Purchase Logistic Regression": {
+      "accuracy": 0.6569,
+      "precision": 0.2734,
+      "recall": 0.4911,
+      "f1": 0.3512,
+      "roc_auc": 0.6307,
+      "pr_auc": 0.2826,
+      "brier": 0.2286,
+      "opt_threshold": 0.392,
+      "opt_f1": 0.3563,
+      "opt_precision": 0.2422,
+      "opt_recall": 0.6742,
+      "confusion_matrix": [
+        [
+          9024,
+          3950
+        ],
+        [
+          1540,
+          1486
+        ]
+      ]
+    },
+    "Pre-Purchase Random Forest": {
+      "accuracy": 0.6102,
+      "precision": 0.2597,
+      "recall": 0.5734,
+      "f1": 0.3575,
+      "roc_auc": 0.6371,
+      "pr_auc": 0.2976,
+      "brier": 0.2246,
+      "opt_threshold": 0.529,
+      "opt_f1": 0.3618,
+      "opt_precision": 0.2715,
+      "opt_recall": 0.542,
+      "confusion_matrix": [
+        [
+          8028,
+          4946
+        ],
+        [
+          1291,
+          1735
+        ]
+      ]
+    },
+    "Pre-Purchase Gradient Boosting": {
+      "accuracy": 0.6036,
+      "precision": 0.2559,
+      "recall": 0.5744,
+      "f1": 0.354,
+      "roc_auc": 0.6164,
+      "pr_auc": 0.2725,
+      "brier": 0.2343,
+      "opt_threshold": 0.503,
+      "opt_f1": 0.3554,
+      "opt_precision": 0.2574,
+      "opt_recall": 0.5737,
+      "confusion_matrix": [
+        [
+          7919,
+          5055
+        ],
+        [
+          1288,
+          1738
+        ]
+      ]
+    },
+    "Post-Review Sentiment (TF-IDF + LR)": {
+      "accuracy": 0.8958,
+      "precision": 0.6778,
+      "recall": 0.8553,
+      "f1": 0.7563,
+      "roc_auc": 0.9508,
+      "pr_auc": 0.8539,
+      "brier": 0.0809,
+      "confusion_matrix": [
+        [
+          11744,
+          1230
+        ],
+        [
+          438,
+          2588
+        ]
+      ]
+    }
+  },
+  "cross_validation": {
+    "cv_folds": 5,
+    "model": "Logistic Regression (Catalog + User Profile Only, No Target Encoding)",
+    "mean_roc_auc": 0.588,
+    "std_roc_auc": 0.0045,
+    "fold_scores": [
+      0.5815,
+      0.5866,
+      0.5892,
+      0.5874,
+      0.5955
+    ]
+  },
+  "segment_metrics": {
+    "skin_type": {
+      "combination": {
+        "n": 8188,
+        "mismatch_rate": 0.1882,
+        "roc_auc": 0.6468,
+        "recall": 0.5996,
+        "precision": 0.2711,
+        "f1": 0.3734
+      },
+      "dry": {
+        "n": 2843,
+        "mismatch_rate": 0.1836,
+        "roc_auc": 0.6196,
+        "recall": 0.5977,
+        "precision": 0.2514,
+        "f1": 0.3539
+      },
+      "normal": {
+        "n": 2020,
+        "mismatch_rate": 0.1871,
+        "roc_auc": 0.5747,
+        "recall": 0.5106,
+        "precision": 0.2295,
+        "f1": 0.3167
+      },
+      "oily": {
+        "n": 1761,
+        "mismatch_rate": 0.1902,
+        "roc_auc": 0.5802,
+        "recall": 0.5045,
+        "precision": 0.2293,
+        "f1": 0.3153
+      },
+      "unknown": {
+        "n": 1188,
+        "mismatch_rate": 0.2104,
+        "roc_auc": 0.5683,
+        "recall": 0.56,
+        "precision": 0.2473,
+        "f1": 0.3431
+      }
+    },
+    "price_band": {
+      "budget": {
+        "n": 3770,
+        "mismatch_rate": 0.2361,
+        "roc_auc": 0.6056,
+        "recall": 0.6135,
+        "precision": 0.2993,
+        "f1": 0.4024
+      },
+      "mid": {
+        "n": 5060,
+        "mismatch_rate": 0.1791,
+        "roc_auc": 0.6325,
+        "recall": 0.5905,
+        "precision": 0.2612,
+        "f1": 0.3622
+      },
+      "premium": {
+        "n": 7170,
+        "mismatch_rate": 0.1715,
+        "roc_auc": 0.6054,
+        "recall": 0.5341,
+        "precision": 0.2249,
+        "f1": 0.3166
+      }
+    }
+  },
+  "top_features": [
+    {
+      "feature": "train_sp_mismatch_rate",
+      "importance": 0.495
+    },
+    {
+      "feature": "train_prod_mismatch_rate",
+      "importance": 0.1912
+    },
+    {
+      "feature": "train_prod_avg_rating",
+      "importance": 0.1715
+    },
+    {
+      "feature": "review_volume_log",
+      "importance": 0.0412
+    },
+    {
+      "feature": "popularity_log",
+      "importance": 0.0214
+    },
+    {
+      "feature": "price_log",
+      "importance": 0.012
+    },
+    {
+      "feature": "skin_type_clean_combination",
+      "importance": 0.01
+    },
+    {
+      "feature": "ingredient_count",
+      "importance": 0.0093
+    },
+    {
+      "feature": "new",
+      "importance": 0.0052
+    },
+    {
+      "feature": "skin_type_clean_normal",
+      "importance": 0.0031
+    },
+    {
+      "feature": "price_band_budget",
+      "importance": 0.0024
+    },
+    {
+      "feature": "skin_type_clean_oily",
+      "importance": 0.0022
+    }
+  ],
+  "top_sentiment_terms": {
+    "mismatch_signals": [
+      {
+        "term": "unfortunately",
+        "coef": 9.013
+      },
+      {
+        "term": "wanted love",
+        "coef": 8.966
+      },
+      {
+        "term": "disappointed",
+        "coef": 7.23
+      },
+      {
+        "term": "broke",
+        "coef": 6.786
+      },
+      {
+        "term": "didn",
+        "coef": 6.412
+      },
+      {
+        "term": "ok",
+        "coef": 6.347
+      },
+      {
+        "term": "sadly",
+        "coef": 6.002
+      },
+      {
+        "term": "did",
+        "coef": 5.912
+      },
+      {
+        "term": "okay",
+        "coef": 5.617
+      },
+      {
+        "term": "return",
+        "coef": 5.605
+      },
+      {
+        "term": "returned",
+        "coef": 5.601
+      },
+      {
+        "term": "disappointing",
+        "coef": 5.496
+      }
+    ],
+    "satisfaction_signals": [
+      {
+        "term": "love",
+        "coef": -12.161
+      },
+      {
+        "term": "amazing",
+        "coef": -9.645
+      },
+      {
+        "term": "perfect",
+        "coef": -6.97
+      },
+      {
+        "term": "smooth",
+        "coef": -5.904
+      },
+      {
+        "term": "highly recommend",
+        "coef": -5.815
+      },
+      {
+        "term": "best",
+        "coef": -5.727
+      },
+      {
+        "term": "soft",
+        "coef": -5.466
+      },
+      {
+        "term": "great",
+        "coef": -5.425
+      },
+      {
+        "term": "highly",
+        "coef": -5.139
+      },
+      {
+        "term": "definitely",
+        "coef": -5.015
+      },
+      {
+        "term": "really like",
+        "coef": -4.879
+      },
+      {
+        "term": "helped",
+        "coef": -4.821
+      }
+    ]
+  },
+  "recommender_meta": {
+    "eval_users": 1500,
+    "total_multi_interaction_users": 67207,
+    "catalog_size": 2420,
+    "tfidf_features": 49444,
+    "k": 10,
+    "protocol": "Temporal Leave-One-Out (most recent positive interaction rating >= 4 held out)"
+  },
+  "recommender_results": {
+    "Popularity Baseline": {
+      "hit_rate_at_10": 0.0,
+      "precision_at_10": 0.0,
+      "recall_at_10": 0.0,
+      "ndcg_at_10": 0.0,
+      "catalog_coverage_at_10": 0.0041,
+      "unique_items_recommended": 10,
+      "intra_list_diversity": 0.9434,
+      "mean_novelty_bits": 7.6678
+    },
+    "TF-IDF Content-Based": {
+      "hit_rate_at_10": 0.3113,
+      "precision_at_10": 0.0311,
+      "recall_at_10": 0.3113,
+      "ndcg_at_10": 0.2495,
+      "catalog_coverage_at_10": 0.8446,
+      "unique_items_recommended": 2044,
+      "intra_list_diversity": 0.8099,
+      "mean_novelty_bits": 13.0871
+    },
+    "Hybrid (Content + Skin-Type + Pop)": {
+      "hit_rate_at_10": 0.3173,
+      "precision_at_10": 0.0317,
+      "recall_at_10": 0.3173,
+      "ndcg_at_10": 0.2555,
+      "catalog_coverage_at_10": 0.6963,
+      "unique_items_recommended": 1685,
+      "intra_list_diversity": 0.8395,
+      "mean_novelty_bits": 12.2231
+    }
+  },
+  "business_projections": {
+    "assumptions": {
+      "orders": 100000,
+      "avg_skincare_price_usd": 60.51,
+      "baseline_mismatch_rate": 0.1892,
+      "return_trigger_rate": 0.25,
+      "handling_cost_usd": 14.0
+    },
+    "scenarios": [
+      {
+        "name": "Conservative (10% Mismatch Cut)",
+        "relative_mismatch_reduction": 0.1,
+        "avoided_mismatches": 1892,
+        "avoided_returns": 473,
+        "savings_usd": 35244,
+        "illustrative_cvr_lift_pct": 1.5
+      },
+      {
+        "name": "Moderate (20% Mismatch Cut)",
+        "relative_mismatch_reduction": 0.2,
+        "avoided_mismatches": 3784,
+        "avoided_returns": 946,
+        "savings_usd": 70489,
+        "illustrative_cvr_lift_pct": 3.0
+      },
+      {
+        "name": "Target Hybrid (30% Mismatch Cut)",
+        "relative_mismatch_reduction": 0.3,
+        "avoided_mismatches": 5676,
+        "avoided_returns": 1419,
+        "savings_usd": 105733,
+        "illustrative_cvr_lift_pct": 5.0
+      }
+    ]
+  }
+}
